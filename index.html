@@ -22,7 +22,7 @@
   "url": "https://javiermenrev.github.io/",
   "sameAs": [
     "https://github.com/JavierMenRev",
-    "https://www.linkedin.com/in/javier-mendoza-revilla-048673109/",
+    "https://www.linkedin.com/in/javier-mendoza-revilla-phd-048673109/",
     "https://scholar.google.co.uk/citations?user=OGNeqk4AAAAJ"
   ]
 }
@@ -86,12 +86,16 @@ h2 { font-size: 1.625rem; font-weight: 800; line-height: 1.2; letter-spacing: -0
 .entry h3 { font-size: 1.1875rem; font-weight: 700; line-height: 1.35; }
 .entry p { max-width: 40em; margin-top: 6px; }
 .entry .meta { color: var(--soft); }
+.skills > div { display: grid; grid-template-columns: 200px 1fr; gap: 4px 28px; }
+.skills > div + div { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.skills dt { font-weight: 700; }
 .big { font-size: 1.3125rem; line-height: 1.5; max-width: 32em; }
 
 footer { border-top: 1px solid var(--rule); padding: 24px 0 48px; color: var(--soft); }
 
 @media (max-width: 760px) {
   .intro { padding: 32px 0 40px; }
+  .skills > div { grid-template-columns: 1fr; }
   section.block { grid-template-columns: 1fr; gap: 24px; padding-bottom: 56px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -103,6 +107,7 @@ footer { border-top: 1px solid var(--rule); padding: 24px 0 48px; color: var(--s
 
 <nav aria-label="Sections">
   <a href="#research">Research</a>
+  <a href="#skills">Skills</a>
   <a href="#code">Code</a>
   <a href="#background">Background</a>
   <a href="#contact">Contact</a>
@@ -119,7 +124,7 @@ footer { border-top: 1px solid var(--rule); padding: 24px 0 48px; color: var(--s
     <!-- <a href="cv.pdf">CV (PDF)</a> -->
     <a href="https://scholar.google.co.uk/citations?user=OGNeqk4AAAAJ&amp;hl=en">Google Scholar</a>
     <a href="https://github.com/JavierMenRev">GitHub</a>
-    <a href="https://www.linkedin.com/in/javier-mendoza-revilla-048673109/">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/javier-mendoza-revilla-phd-048673109/">LinkedIn</a>
   </div>
 </header>
 
@@ -148,6 +153,11 @@ footer { border-top: 1px solid var(--rule); padding: 24px 0 48px; color: var(--s
   <h2>Human evolution and immunity</h2>
   <div>
     <article class="entry">
+      <h3><a href="https://www.nature.com/articles/s41586-021-03236-5">Genomic insights into population history and biological adaptation in Oceania</a></h3>
+      <p class="meta">Nature, 2021. Co-first author.</p>
+      <p>317 high-coverage genomes from 20 Pacific populations, used to reconstruct how the region was settled and how natural selection and archaic ancestry shaped the people living there.</p>
+    </article>
+    <article class="entry">
       <h3><a href="https://doi.org/10.1093/molbev/msac076">Disentangling signatures of selection before and after European colonization in Latin Americans</a></h3>
       <p class="meta">Molecular Biology and Evolution, 2022. First and co-corresponding author.</p>
       <p>A statistical model that tells whether selection acted before or after populations mixed, applied to about 4,000 people from Brazil, Chile, Colombia, Mexico and Peru. <a href="https://www.pasteur.fr/en/research-journal/news/evolutionary-history-latin-americans-unveiled">Read Institut Pasteur's summary</a>.</p>
@@ -158,6 +168,32 @@ footer { border-top: 1px solid var(--rule); padding: 24px 0 48px; color: var(--s
       <p>Single-cell RNA sequencing of blood cells from 222 donors, used to separate genetic from environmental causes of differing immune responses.</p>
     </article>
   </div>
+</section>
+
+<section class="block" id="skills">
+  <h2>Technical skills</h2>
+  <dl class="skills">
+    <div>
+      <dt>Foundation models</dt>
+      <dd>Fine-tuning genomic and protein LMs (NTv3, ESM2); zero-shot variant-effect prediction; masked diffusion (MDLM); multi-task regression</dd>
+    </div>
+    <div>
+      <dt>Genomic modelling</dt>
+      <dd>GWAS, genomic prediction (GBLUP/PRS), population structure, selection scans</dd>
+    </div>
+    <div>
+      <dt>Bioinformatics &amp; omics</dt>
+      <dd>Multi-omics integration; VCF/bcftools, PLINK, Bioconductor, GFF/GTF, FASTA; RNA-seq, ATAC-seq, proteomics, reporter assays</dd>
+    </div>
+    <div>
+      <dt>Languages &amp; ML frameworks</dt>
+      <dd>Python, R, Bash; JAX/Flax, PyTorch, Hugging Face; Hydra, NumPy/pandas, Tidyverse</dd>
+    </div>
+    <div>
+      <dt>ML engineering &amp; deployment</dt>
+      <dd>Partner-facing pipelines, model cards, DVC, Neptune/MLflow, S3, HPC/GPU/TPU, conda/uv, Docker, Nextflow, Git/GitHub, CI</dd>
+    </div>
+  </dl>
 </section>
 
 <section class="block" id="code">
